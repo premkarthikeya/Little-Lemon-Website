@@ -1,0 +1,74 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  scroll-behavior: smooth;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  background: #f4f4f4;
+  padding: 1rem 2rem;
+}
+
+.header nav a {
+  margin-left: 1rem;
+  text-decoration: none;
+  color: #333;
+}
+
+.hero {
+  padding: 4rem 2rem;
+  text-align: center;
+  background-color: #495e57;
+  color: white;
+}
+
+.cta-btn {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.7rem 1.5rem;
+  background: #f4ce14;
+  color: black;
+  font-weight: bold;
+  text-decoration: none;
+  border-radius: 8px;
+}
+
+.highlights {
+  padding: 3rem 2rem;
+  text-align: center;
+}
+
+.cards {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  margin-top: 2rem;
+}
+
+.card {
+  background: #f4f4f4;
+  padding: 1rem;
+  border-radius: 8px;
+  width: 200px;
+}
+
+.booking {
+  padding: 3rem 2rem;
+  background: #eee;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  width: 250px;
+  margin: auto;
+}
+
+footer {
+  background: #333;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+}
